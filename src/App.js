@@ -6,84 +6,121 @@ function App() {
     <div>
       {/* NAVBAR */}
       <header className="nav">
-        <div className="nav-left">
-          <span className="logo">Tom Dempsey</span>
+        <div className="nav-inner">
+          <div className="nav-left">
+            <span className="logo">Tom Dempsey</span>
+          </div>
+          <nav className="nav-right">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </nav>
         </div>
-        <nav className="nav-right">
-          <a href="#home">Home</a>
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </nav>
       </header>
 
       {/* HERO / HOME SECTION */}
       <section id="home" className="section hero">
-        <div className="hero-content">
-          <h1>Front-End Developer & Student-Athlete</h1>
-          <p>
-            This is a placeholder portfolio site to showcase my projects from
-            the Web Development Bootcamp. Content and projects will be added
-            here later.
-          </p>
-          <button className="primary-btn">View My Work</button>
+        <div className="container">
+          <div className="hero-content">
+            <h1>Front-End Developer • Student-Athlete</h1>
+            <p>
+              I build clean, responsive web experiences with a focus on usability,
+              performance, and modern front-end best practices. Currently studying
+              at Westcliff University and balancing development with competitive
+              volleyball.
+            </p>
+
+            <div className="hero-actions">
+              <a href="#projects" className="primary-btn">
+                View Projects
+              </a>
+              <a href="#contact" className="primary-btn secondary-btn">
+                Contact Me
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* PROJECTS SECTION */}
       <section id="projects" className="section">
-        <h2>Projects</h2>
-        <p className="section-intro">
-          Below are some placeholder projects. These will be replaced with real
-          apps (shopping cart, restaurant review, etc.) later.
-        </p>
-
-        <div className="cards">
-          <div className="card">
-            <h3>Shopping Cart App</h3>
-            <p>
-              React app featuring product listing, shopping cart, and Facebook
-              login checkout flow. (Placeholder description)
+        <div className="container">
+          <div className="section-header">
+            <h2>Projects</h2>
+            <p className="section-intro">
+              A selection of recent work across React and ASP.NET Core—focused on
+              real-world patterns like authentication, CRUD operations, API design,
+              and clean UI structure.
             </p>
-            <div className="card-links">
-              <a href="#!" className="link">
-                Live Demo (coming soon)
-              </a>
-              <a href="#!" className="link">
-                GitHub (coming soon)
-              </a>
-            </div>
           </div>
 
-          <div className="card">
-            <h3>Restaurant Review API</h3>
-            <p>
-              ASP.NET Core API for managing restaurants and reviews. This will be
-              linked to a mobile or web frontend in future modules.
-            </p>
-            <div className="card-links">
-              <a href="#!" className="link">
-                Live Demo (coming soon)
-              </a>
-              <a href="#!" className="link">
-                GitHub (coming soon)
-              </a>
+          <div className="cards">
+            <div className="card">
+              <h3>Shopping Cart App (React)</h3>
+              <p>
+                A React e-commerce flow featuring product browsing and cart
+                management. Built to practice component architecture, state
+                management, and UI consistency.
+              </p>
+              <div className="card-links">
+                <a href="#!" className="link">
+                  Live Demo (coming soon)
+                </a>
+                <a
+                  href="https://github.com/tomdempsey11/m5-lab-assignment"
+                  className="link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
             </div>
-          </div>
 
-          <div className="card">
-            <h3>Portfolio Website</h3>
-            <p>
-              This very site! A React-based portfolio shell that will be expanded
-              with real content by the end of Module 6.
-            </p>
-            <div className="card-links">
-              <a href="#!" className="link">
-                Live Demo (this page)
-              </a>
-              <a href="#!" className="link">
-                GitHub (coming soon)
-              </a>
+            <div className="card">
+              <h3>Restaurant Review API (ASP.NET Core)</h3>
+              <p>
+                A RESTful API that supports restaurant and review management with
+                structured endpoints, validation, and a service-layer approach.
+                Designed to be paired with a front-end or mobile client.
+              </p>
+              <div className="card-links">
+                <a href="#!" className="link">
+                  Live Demo (coming soon)
+                </a>
+                <a
+                  href="https://github.com/tomdempsey11/restaurant-review-app"
+                  className="link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+
+            <div className="card">
+              <h3>Portfolio Website (React)</h3>
+              <p>
+                A responsive personal portfolio designed to present projects,
+                technical skills, and background in a clean, recruiter-friendly
+                format.
+              </p>
+              <div className="card-links">
+                <a href="#home" className="link">
+                  Live Site (this page)
+                </a>
+                <a
+                  href="https://github.com/tomdempsey11/portfolio-site"
+                  className="link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -91,49 +128,112 @@ function App() {
 
       {/* ABOUT SECTION */}
       <section id="about" className="section section-alt">
-        <h2>About Me</h2>
-        <p>
-          I am a student at Westcliff University and an international student
-          from Australia. This section will eventually include a proper bio,
-          skills, and a short story about my journey as a developer and
-          athlete.
-        </p>
-        <p>
-          For now, this is placeholder text to show the layout of the portfolio
-          shell as required by the assignment.
-        </p>
+        <div className="container">
+          <div className="section-header">
+            <h2>About</h2>
+          </div>
+
+          <div className="text-block">
+            <p>
+              I’m Tom Dempsey, a front-end developer and student at Westcliff
+              University. I’m an Australian international student currently based
+              in the United States, and I’m passionate about building modern web
+              applications that feel polished, intuitive, and fast.
+            </p>
+            <p>
+              My background combines software development with high-performance
+              athletics, which has shaped how I work: disciplined execution, clear
+              communication, and consistent improvement. I enjoy turning ideas into
+              clean user interfaces, connecting front-ends to APIs, and shipping
+              projects end-to-end.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* SKILLS SECTION */}
+      <section id="skills" className="section">
+        <div className="container">
+          <div className="section-header">
+            <h2>Skills</h2>
+            <p className="section-intro">
+              Tools and technologies I use to design, build, and ship web projects.
+            </p>
+          </div>
+
+          <div className="cards">
+            <div className="card">
+              <h3>Front-End</h3>
+              <p>
+                React, JavaScript, HTML5, CSS3, responsive layout, component-based
+                UI, basic accessibility and performance best practices.
+              </p>
+            </div>
+
+            <div className="card">
+              <h3>Back-End / APIs</h3>
+              <p>
+                ASP.NET Core Web API, REST principles, CRUD operations, validation,
+                authentication fundamentals, and working with client-server
+                architecture.
+              </p>
+            </div>
+
+            <div className="card">
+              <h3>Workflow</h3>
+              <p>
+                Git & GitHub, debugging, clean project structure, documentation,
+                and iterative development using feedback and testing.
+              </p>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* CONTACT SECTION */}
       <section id="contact" className="section">
-        <h2>Contact</h2>
-        <p className="section-intro">
-          This is a placeholder contact form. It doesn&apos;t submit anywhere
-          yet, but shows where a real form will live later.
-        </p>
+        <div className="container">
+          <div className="section-header">
+            <h2>Contact</h2>
+            <p className="section-intro">
+              Want to collaborate or have a question about my work? Send a message
+              below and I’ll get back to you.
+            </p>
+          </div>
 
-        <form className="contact-form">
-          <div className="form-row">
-            <label>Name</label>
-            <input type="text" placeholder="Your name" />
-          </div>
-          <div className="form-row">
-            <label>Email</label>
-            <input type="email" placeholder="your@email.com" />
-          </div>
-          <div className="form-row">
-            <label>Message</label>
-            <textarea rows="4" placeholder="Tell me about your project..." />
-          </div>
-          <button type="submit" className="primary-btn">
-            Send Message (placeholder)
-          </button>
-        </form>
+          <form className="contact-form">
+            <div className="form-row">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" />
+            </div>
+
+            <div className="form-row">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" />
+            </div>
+
+            <div className="form-row">
+              <label>Message</label>
+              <textarea rows="4" placeholder="Tell me what you’re working on..." />
+            </div>
+
+            <button type="submit" className="primary-btn">
+              Send Message
+            </button>
+
+            <p className="contact-note">
+              Note: This form is currently UI-only. If you’d prefer, contact me
+              via GitHub using the links above.
+            </p>
+          </form>
+        </div>
       </section>
 
       {/* FOOTER */}
       <footer className="footer">
-        <p>© {new Date().getFullYear()} Tom Dempsey. Portfolio shell for M5.</p>
+        <div className="container">
+          <p>© {new Date().getFullYear()} Tom Dempsey.</p>
+        </div>
       </footer>
     </div>
   );
